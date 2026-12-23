@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronRight, Copy, Flame, Heart, Instagram, Trophy, X, Zap, Calendar } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import gameContentData from './data/gameContent.json';
 import { AdBannerSlot, AdTestOverlays } from './components/AdOverlay';
 import { DailyChallenge } from './components/DailyChallenge';
@@ -211,6 +212,7 @@ export default function App() {
 
   return (
     <div className="app-backdrop min-h-dvh w-full overflow-x-hidden">
+      <Analytics />
       <div className="shell-surface relative mx-auto flex min-h-dvh w-full max-w-[480px] flex-col overflow-x-hidden border-x border-[#ffe0b2]/12 shadow-[0_0_80px_rgba(0,0,0,0.85)]">
         <Header
           mode={mode}
