@@ -1,0 +1,6 @@
+{
+  "name": "Daily Desi Brain",
+  "description": "Fast-paced mobile-first daily 5-letter word puzzle and endless Hindi, Hinglish, and Indian pop-culture trivia rush.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

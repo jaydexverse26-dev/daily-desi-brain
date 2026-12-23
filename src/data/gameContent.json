@@ -1,0 +1,856 @@
+{
+  "words": [
+    {
+      "word": "KURTA",
+      "category": "Desi Fashion",
+      "clue": "Classic collarless tunic worn with pajamas or jeans.",
+      "funFact": "From festive weddings to lazy Sundays, the kurta never goes out of style."
+    },
+    {
+      "word": "LASSI",
+      "category": "Desi Drink",
+      "clue": "Thick Punjabi yogurt drink, sweet or salty, best in a tall steel glass.",
+      "funFact": "A proper Patiala lassi topped with malai can replace an entire lunch."
+    },
+    {
+      "word": "DHABA",
+      "category": "Road Trip",
+      "clue": "Highway eatery famous for tadka dal, tandoori roti, and charpais.",
+      "funFact": "The best highway parathas are always found at 2 AM with extra white butter."
+    },
+    {
+      "word": "CURRY",
+      "category": "Desi Food",
+      "clue": "Savory spiced gravy whose name comes from the Tamil word 'kari'.",
+      "funFact": "No two households in India ever make the exact same masala blend."
+    },
+    {
+      "word": "SITAR",
+      "category": "Music",
+      "clue": "Long-necked plucked string instrument made iconic by Ravi Shankar.",
+      "funFact": "Its sympathetic strings create that unmistakable shimmering resonance."
+    },
+    {
+      "word": "TABLA",
+      "category": "Music",
+      "clue": "Twin hand drums keeping rhythm across classical and Bollywood songs.",
+      "funFact": "The right drum is the dayan and the bigger bass drum is the bayan."
+    },
+    {
+      "word": "MANGO",
+      "category": "Summer Icon",
+      "clue": "The undisputed king of fruits — Alphonso, Dasheri, or Kesar.",
+      "funFact": "India produces nearly half of the world's mango supply every summer."
+    },
+    {
+      "word": "KULFI",
+      "category": "Dessert",
+      "clue": "Dense frozen milk dessert often served in a matka or on a stick.",
+      "funFact": "Unlike Western ice cream, kulfi isn't whipped — giving it a richer bite."
+    },
+    {
+      "word": "HENNA",
+      "category": "Tradition",
+      "clue": "Botanical dye used for intricate bridal mehndi patterns on hands.",
+      "funFact": "Legend says the darker the stain, the deeper the love."
+    },
+    {
+      "word": "LOTUS",
+      "category": "Heritage",
+      "clue": "Sacred pink flower that blooms cleanly above muddy water.",
+      "funFact": "Known as 'kamal' in Hindi, it has been a cultural motif for millennia."
+    },
+    {
+      "word": "DOSTI",
+      "category": "Hinglish",
+      "clue": "Word for friendship celebrated on every college canteen bench.",
+      "funFact": "From Sholay to Dil Chahta Hai, dosti drives Bollywood's greatest hits."
+    },
+    {
+      "word": "BHAJI",
+      "category": "Street Food",
+      "clue": "Spicy mashed veggie partner to butter-toasted pav on Mumbai streets.",
+      "funFact": "Pav bhaji began as a quick midnight meal for Mumbai textile mill workers."
+    },
+    {
+      "word": "SPICE",
+      "category": "Kitchen",
+      "clue": "Cardamom, cumin, clove, and turmeric all belong to this fiery family.",
+      "funFact": "Most Indian tadka begins by blooming whole spices in hot ghee or oil."
+    },
+    {
+      "word": "SAREE",
+      "category": "Desi Fashion",
+      "clue": "Unstitched drape ranging from five to nine yards of silk or cotton.",
+      "funFact": "There are over 80 documented ways to drape a saree across India."
+    },
+    {
+      "word": "GULAB",
+      "category": "Sweets",
+      "clue": "Rose-scented word that sits right before 'jamun' in everyone's favorite mithai.",
+      "funFact": "The syrup gets its signature floral aroma from cardamom and rose water."
+    }
+  ],
+  "trivia": [
+    {
+      "id": "t01",
+      "category": "Bollywood",
+      "question": "In 'Sholay', what is the exact name of Gabbar Singh's iconic sidekick?",
+      "options": ["Sambha", "Kancha", "Teja", "Shakaal"],
+      "answerIndex": 0,
+      "explanation": "Sambha sat perched on the cliff delivering one of cinema's most famous short lines: 'Poore pachaas hazaar!'"
+    },
+    {
+      "id": "t02",
+      "category": "Desi Food",
+      "question": "Which street food's name literally changes to 'Puchka' in Kolkata and 'Golgappa' in Delhi?",
+      "options": ["Dahi Vada", "Pani Puri", "Sev Puri", "Aloo Tikki"],
+      "answerIndex": 1,
+      "explanation": "It's Pani Puri in Mumbai, Golgappa in North India, Puchka in Bengal, and Gupchup in Odisha."
+    },
+    {
+      "id": "t03",
+      "category": "Hinglish",
+      "question": "What does 'Jugaad' best translate to in everyday Indian problem-solving?",
+      "options": ["Afternoon nap", "Clever frugal hack", "Loud argument", "Spicy snack"],
+      "answerIndex": 1,
+      "explanation": "Jugaad celebrates creative, resourceful fixes using whatever is close at hand."
+    },
+    {
+      "id": "t04",
+      "category": "Cricket",
+      "question": "Which Indian cricketer is famously nicknamed 'The Wall'?",
+      "options": ["Sourav Ganguly", "Rahul Dravid", "VVS Laxman", "Anil Kumble"],
+      "answerIndex": 1,
+      "explanation": "Rahul Dravid earned the title for his rock-solid defense and unmatched patience at the crease."
+    },
+    {
+      "id": "t05",
+      "category": "Bollywood",
+      "question": "Finish the classic DDLJ dialogue: 'Bade bade deshon mein aisi chhoti chhoti baatein...'",
+      "options": ["chalti rehti hain", "hoti rehti hain", "banti rehti hain", "dikhti rehti hain"],
+      "answerIndex": 1,
+      "explanation": "Raj tells Simran 'hoti rehti hain, Senorita!' in Dilwale Dulhania Le Jayenge."
+    },
+    {
+      "id": "t06",
+      "category": "Music & TV",
+      "question": "What was the name of the iconic 90s superhero played by Mukesh Khanna?",
+      "options": ["Aryamaan", "Shaktimaan", "Karma", "Vikraal"],
+      "answerIndex": 1,
+      "explanation": "Shaktimaan spun his way into Sunday morning memories across every Indian living room."
+    },
+    {
+      "id": "t07",
+      "category": "Desi Food",
+      "question": "Which spice gives Indian yellow dal its bright golden color?",
+      "options": ["Coriander", "Turmeric", "Fennel", "Asafoetida"],
+      "answerIndex": 1,
+      "explanation": "Haldi (turmeric) adds both warm earthy flavor and that unmistakable golden glow."
+    },
+    {
+      "id": "t08",
+      "category": "India Trivia",
+      "question": "Which Indian city is known as the 'Pink City'?",
+      "options": ["Udaipur", "Jodhpur", "Jaipur", "Jaisalmer"],
+      "answerIndex": 2,
+      "explanation": "Jaipur's old city buildings were painted terracotta pink in 1876 to welcome a royal visit."
+    },
+    {
+      "id": "t09",
+      "category": "Bollywood",
+      "question": "In '3 Idiots', what was Rancho's real name revealed at the end?",
+      "options": ["Ranchhoddas Chanchad", "Phunsukh Wangdu", "Chatur Ramalingam", "Viru Sahastrabuddhe"],
+      "answerIndex": 1,
+      "explanation": "Phunsukh Wangdu turned out to be the brilliant scientist with 400 patents."
+    },
+    {
+      "id": "t10",
+      "category": "Hinglish",
+      "question": "If someone says 'Bindaas ho jao', what are they advising you to be?",
+      "options": ["Super punctual", "Carefree & chill", "Extra polite", "Very quiet"],
+      "answerIndex": 1,
+      "explanation": "'Bindaas' captures effortless confidence and zero stress."
+    },
+    {
+      "id": "t11",
+      "category": "Cricket",
+      "question": "Who hit six sixes in a single over during the 2007 T20 World Cup?",
+      "options": ["MS Dhoni", "Yuvraj Singh", "Virender Sehwag", "Rohit Sharma"],
+      "answerIndex": 1,
+      "explanation": "Yuvraj Singh smacked all six balls off Stuart Broad into the Durban stands."
+    },
+    {
+      "id": "t12",
+      "category": "Desi Food",
+      "question": "Which famous Hyderabadi dish is slow-cooked sealed inside a pot with dough?",
+      "options": ["Dum Biryani", "Ghee Roast", "Kadai Paneer", "Malai Kofta"],
+      "answerIndex": 0,
+      "explanation": "The 'dum' technique traps aromatic saffron, mint, and spice steam inside the handi."
+    },
+    {
+      "id": "t13",
+      "category": "Bollywood",
+      "question": "In 'Hera Pheri', who mistakenly gets calls meant for 'Kabira Speaking'?",
+      "options": ["Raju", "Shyam", "Babu Rao", "Totla Seth"],
+      "answerIndex": 2,
+      "explanation": "Baburao Ganpatrao Apte's wrong-number phone calls sparked endless comedy gold."
+    },
+    {
+      "id": "t14",
+      "category": "India Trivia",
+      "question": "How many spokes are there in the Ashoka Chakra on the Indian national flag?",
+      "options": ["16", "20", "24", "32"],
+      "answerIndex": 2,
+      "explanation": "The 24 navy-blue spokes symbolize the 24 hours of a day and constant progress."
+    },
+    {
+      "id": "t15",
+      "category": "Music & TV",
+      "question": "Which composer won two Academy Awards for 'Slumdog Millionaire'?",
+      "options": ["Ilaiyaraaja", "A.R. Rahman", "Pritam", "Shankar Mahadevan"],
+      "answerIndex": 1,
+      "explanation": "A.R. Rahman won both Best Original Score and Best Original Song for 'Jai Ho'."
+    },
+    {
+      "id": "t16",
+      "category": "Hinglish",
+      "question": "What does the phrase 'Timepass' describe when you eat salted peanuts on a train?",
+      "options": ["Checking the schedule", "Killing time pleasantly", "Rushing to board", "Splitting the bill"],
+      "answerIndex": 1,
+      "explanation": "'Timepass' is India's proudest contribution to the art of relaxing without guilt."
+    },
+    {
+      "id": "t17",
+      "category": "Desi Food",
+      "question": "What is the crispy outer shell of a samosa typically filled with in North India?",
+      "options": ["Spiced potatoes & peas", "Sweet coconut", "Paneer & spinach", "Roasted corn"],
+      "answerIndex": 0,
+      "explanation": "Flaky ajwain pastry stuffed with cumin-spiced aloo-matar is the rain-day champion."
+    },
+    {
+      "id": "t18",
+      "category": "Cricket",
+      "question": "In what year did India win its first Cricket World Cup?",
+      "options": ["1979", "1983", "1987", "1992"],
+      "answerIndex": 1,
+      "explanation": "Kapil Dev's underdogs stunned the West Indies at Lord's in 1983."
+    },
+    {
+      "id": "t19",
+      "category": "Bollywood",
+      "question": "Which movie made the line 'How's the josh?' a nationwide catchphrase?",
+      "options": ["Chak De! India", "Uri: The Surgical Strike", "Lagaan", "Dangal"],
+      "answerIndex": 1,
+      "explanation": "Vicky Kaushal's booming rally cry immediately drew a chorus of 'High, sir!'"
+    },
+    {
+      "id": "t20",
+      "category": "India Trivia",
+      "question": "Which board game originated in ancient India as 'Moksha Patam'?",
+      "options": ["Carrom", "Snakes & Ladders", "Scrabble", "Checkers"],
+      "answerIndex": 1,
+      "explanation": "Originally designed to teach karma — virtues climbed ladders while vices slid down snakes."
+    },
+    {
+      "id": "t21",
+      "category": "Hinglish",
+      "question": "In Mumbai slang, what does calling someone 'Bantai' mean?",
+      "options": ["Boss", "Friend / bro", "Neighbor", "Chef"],
+      "answerIndex": 1,
+      "explanation": "Popularized across Bollywood and hip-hop, 'bantai' is an affectionate term for a buddy."
+    },
+    {
+      "id": "t22",
+      "category": "Desi Food",
+      "question": "Which iconic masala chai spice is actually a dried flower bud?",
+      "options": ["Cardamom", "Clove", "Cinnamon", "Nutmeg"],
+      "answerIndex": 1,
+      "explanation": "Cloves (laung) pack warm oiliness from unopened flower buds."
+    },
+    {
+      "id": "t23",
+      "category": "Music & TV",
+      "question": "Who sang the timeless hit 'Chaiyya Chaiyya' atop a moving train?",
+      "options": ["Sonu Nigam", "Sukhwinder Singh", "KK", "Udit Narayan"],
+      "answerIndex": 1,
+      "explanation": "Sukhwinder Singh and Sapna Awasthi voiced Gulzar's lyrics to A.R. Rahman's driving beat."
+    },
+    {
+      "id": "t24",
+      "category": "Bollywood",
+      "question": "In 'Zindagi Na Milegi Dobara', which country hosts the trio's famous road trip?",
+      "options": ["Italy", "Portugal", "Spain", "Greece"],
+      "answerIndex": 2,
+      "explanation": "From La Tomatina in Buñol to skydiving in Seville, Spain practically became the fourth star."
+    },
+    {
+      "id": "t25",
+      "category": "India Trivia",
+      "question": "Which state in India is known as 'God's Own Country'?",
+      "options": ["Goa", "Himachal Pradesh", "Kerala", "Sikkim"],
+      "answerIndex": 2,
+      "explanation": "Kerala earned the tagline for its backwaters, coconut groves, and misty hills."
+    },
+    {
+      "id": "t26",
+      "category": "Cricket",
+      "question": "Which Indian captain led the team to the 2007 T20, 2011 ODI, and 2013 Champions Trophy titles?",
+      "options": ["Virat Kohli", "MS Dhoni", "Kapil Dev", "Sourav Ganguly"],
+      "answerIndex": 1,
+      "explanation": "MS Dhoni remains the only captain to sweep all three major white-ball ICC trophies."
+    },
+    {
+      "id": "t27",
+      "category": "Desi Food",
+      "question": "Which creamy yellow drink blends ripe Alphonso mango pulp with yogurt?",
+      "options": ["Thandai", "Mango Lassi", "Aam Panna", "Shikanji"],
+      "answerIndex": 1,
+      "explanation": "Mango lassi is summer sweetness in a glass, especially with a pinch of cardamom."
+    },
+    {
+      "id": "t28",
+      "category": "Hinglish",
+      "question": "What does every Indian mom mean when she tells guests 'Bas 5 minute mein nikal rahe hain'?",
+      "options": ["Leaving right now", "At least 25 more minutes", "Cancelled the trip", "Already outside"],
+      "answerIndex": 1,
+      "explanation": "Indian Standard Time adds a generous buffer whenever shoes and keys are involved."
+    },
+    {
+      "id": "t29",
+      "category": "Bollywood",
+      "question": "Which film features the cricket match against British officers in Champaner?",
+      "options": ["MS Dhoni", "Lagaan", "Iqbal", "83"],
+      "answerIndex": 1,
+      "explanation": "Bhuvan's village team rallied in Lagaan to cancel three years of unfair taxes."
+    },
+    {
+      "id": "t30",
+      "category": "India Trivia",
+      "question": "Which city is famous as the 'Silicon Valley of India'?",
+      "options": ["Pune", "Hyderabad", "Bengaluru", "Noida"],
+      "answerIndex": 2,
+      "explanation": "Bengaluru pairs breezy weather and filter coffee with India's biggest tech hub."
+    },
+    {
+      "id": "t31",
+      "category": "Meme",
+      "question": "Jab Mummy bole 'Beta 2 minute mein aana', iska asli matlab kya hota hai?",
+      "options": [
+        "Sirf 120 seconds",
+        "Kam se kam 30 minute kaam hai",
+        "Surprise gift milne wala hai",
+        "Chai ban gayi hai"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indian moms ka time alag chalta hai."
+    },
+    {
+      "id": "t32",
+      "category": "Meme",
+      "question": "Exam hall mein sabse bada jhooth kaunsa hota hai?",
+      "options": [
+        "Paper bahut aasaan tha",
+        "Mera pen kho gaya",
+        "Mujhe kuch nahi aata bhai",
+        "Last page pe likha hai"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ye bolne wala hi topper nikalta hai."
+    },
+    {
+      "id": "t33",
+      "category": "Meme",
+      "question": "Dost ka phone charge par laga ho aur battery 2% ho, toh pehla step kya hai?",
+      "options": [
+        "Airplane mode on kar do",
+        "Charger nikal ke apna laga do",
+        "Brightness 100% kar do",
+        "Instagram Reels dekhna"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dostana apni jagah, battery apni jagah."
+    },
+    {
+      "id": "t34",
+      "category": "Meme",
+      "question": "Subah alarm 6:00 AM ka lagane ke baad sabse pehle kya hota hai?",
+      "options": [
+        "Gym jaana",
+        "Healthy breakfast",
+        "Thande paani se nahana",
+        "Snooze karke seedha 7:30 AM"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bas '5 minute aur' wala scam."
+    },
+    {
+      "id": "t35",
+      "category": "Meme",
+      "question": "Jab waiter bole 'Aapka order 5 minute mein aa raha hai', toh kya samajhna chahiye?",
+      "options": [
+        "Abhi toh pyaaz bhi nahi kata",
+        "Kitchen mein aag lag gayi",
+        "Khana plate mein aa chuka hai",
+        "Bill pehle bharna hoga"
+      ],
+      "answerIndex": 0,
+      "explanation": "Waiter aur Mummy ka 5 minute same hota hai."
+    },
+    {
+      "id": "t36",
+      "category": "Meme",
+      "question": "Online delivery app pe khana order karke sabse zyada kya check karte hain?",
+      "options": [
+        "Apna bank balance",
+        "Calories",
+        "Map pe rider kahan pahuncha",
+        "Weather report"
+      ],
+      "answerIndex": 2,
+      "explanation": "Har 10 second mein screen refresh."
+    },
+    {
+      "id": "t37",
+      "category": "Meme",
+      "question": "Rishtedaar shaadi mein milkar sabse pehla sawaal kya poochte hain?",
+      "options": [
+        "Khana kaisa laga?",
+        "Aage ka kya plan hai / kitne % aaye?",
+        "Tera Instagram handle kya hai?",
+        "Wi-Fi password kya hai?"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jo sabse zyada awkward ho."
+    },
+    {
+      "id": "t38",
+      "category": "Meme",
+      "question": "Wi-Fi slow hone par sabse pehla Indian jugaad kya hai?",
+      "options": [
+        "Customer care ko call karo",
+        "Naya router order karo",
+        "Phone window ke bahar rakho",
+        "Router off karke 10 sec baad on karo"
+      ],
+      "answerIndex": 3,
+      "explanation": "Har tech problem ka universal ilaaj."
+    },
+    {
+      "id": "t39",
+      "category": "Meme",
+      "question": "Jab boss/teacher bole 'Koi silly question nahi hai', tab asliyat kya hoti hai?",
+      "options": [
+        "Poochte hi sab hasenge",
+        "Extra marks milenge",
+        "Class khatam ho jayegi",
+        "Chhutti mil jayegi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Isi darr se log chup rehte hain."
+    },
+    {
+      "id": "t40",
+      "category": "Meme",
+      "question": "Chai ke bina subah shuru karne wale log kaise hote hain?",
+      "options": [
+        "Normal insaan",
+        "Maths toppers",
+        "Superhumans ya Aliens",
+        "Subah 5 baje uthne wale"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bina chai ke aankh hi nahi khulti."
+    },
+    {
+      "id": "t41",
+      "category": "Cheeky",
+      "question": "Woh kya hai jo pehle lamba aur kadak hota hai, muh mein jaate hi geela aur naram ho jaata hai?",
+      "options": [
+        "Ice cream",
+        "Chewing gum",
+        "Biscuit",
+        "Dosa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chewing gum! Dimag seedha rakh bhai 😂"
+    },
+    {
+      "id": "t42",
+      "category": "Cheeky",
+      "question": "Raat ko upar chadh ke neeche aata hai, subah phir khada milta hai—ye kya hai?",
+      "options": [
+        "Lift",
+        "Curtain / Parda",
+        "Alarm clock",
+        "Fan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Subah ka alarm ya suraj—yahan seedha jawab alarm clock hai!"
+    },
+    {
+      "id": "t43",
+      "category": "Cheeky",
+      "question": "Aisi kaunsi cheez hai jo jitni zyada geeli hoti jaati hai, utni hi zyada sookhti jaati hai?",
+      "options": [
+        "Kapde",
+        "Sponge",
+        "Towel (Toliya)",
+        "Rumal"
+      ],
+      "answerIndex": 2,
+      "explanation": "Toliya (Towel)—jitna aapko sukhayega, utna khud geela hoga."
+    },
+    {
+      "id": "t44",
+      "category": "Cheeky",
+      "question": "Andar jaate waqt sukha aur kadak hota hai, bahar nikalte waqt geela aur lachakdar ho jaata hai—kya hai?",
+      "options": [
+        "Chammach",
+        "Toothbrush",
+        "Straw",
+        "Chai mein biscuit"
+      ],
+      "answerIndex": 3,
+      "explanation": "Parle-G / chai mein dooba hua biscuit! Classic desi trap."
+    },
+    {
+      "id": "t45",
+      "category": "Cheeky",
+      "question": "Har insaan ke paas hoti hai, koi chhoti koi badi, shaadi ke baad biwi ko deni padti hai—kya?",
+      "options": [
+        "Car",
+        "Surname (Sarname)",
+        "Watch",
+        "Wallet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Surname! Isme bhi galat soch liya kya?"
+    },
+    {
+      "id": "t46",
+      "category": "Cheeky",
+      "question": "Ladkiyan apni kaunsi cheez sabse zyada chhupati hain par sabko dikhani bhi padti hai?",
+      "options": [
+        "Phone password",
+        "Umar (Age)",
+        "Makeup bag",
+        "Chappal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Age (Umar)—hamesha 22 pe atki rehti hai."
+    },
+    {
+      "id": "t47",
+      "category": "Cheeky",
+      "question": "Pehle cheelna padta hai, phir haath mein pakad ke khana padta hai—kya?",
+      "options": [
+        "Aam",
+        "Mooli",
+        "Kela (Banana)",
+        "Gajar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kela! Simple fruit hai bhai, chill."
+    },
+    {
+      "id": "t48",
+      "category": "Cheeky",
+      "question": "Aisa kya hai jo har kisi ke bed ke neeche ya upar milta hai, aur bina pooche dhang se neend nahi aati?",
+      "options": [
+        "Charger",
+        "Ghost",
+        "Books",
+        "Takiya (Pillow)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Takiya (Pillow)—ya phir tumhara phone charger."
+    },
+    {
+      "id": "t49",
+      "category": "Cheeky",
+      "question": "Woh kaunsi cheez hai jo shaadi ki pehli raat ko sabse pehle tooti hai?",
+      "options": [
+        "Khamoshi",
+        "Mobile battery",
+        "Neend",
+        "Chai ka cup"
+      ],
+      "answerIndex": 2,
+      "explanation": "Neend! Function ke thakan ke baad bhi sona mushkil."
+    },
+    {
+      "id": "t50",
+      "category": "Cheeky",
+      "question": "Dabaane se awaaz aati hai aur sab log line mein lag jaate hain—ye kya hai?",
+      "options": [
+        "Horn",
+        "Doorbell (Ghanti)",
+        "Remote",
+        "Keyboard"
+      ],
+      "answerIndex": 1,
+      "explanation": "Doorbell! Subah doodhwala ya delivery wala."
+    },
+    {
+      "id": "t51",
+      "category": "Gen-Z",
+      "question": "Jab dost bole 'Bro I literally didn't study', aur result mein 94% aaye—ye kya hai?",
+      "options": [
+        "NPC energy",
+        "Aura -500",
+        "Pure Topper Scam",
+        "Side quest"
+      ],
+      "answerIndex": 2,
+      "explanation": "Classic topper dialogue — books roz khulti hain par bolna yahi hai."
+    },
+    {
+      "id": "t52",
+      "category": "Gen-Z",
+      "question": "Crush ne Instagram Story dekhi par reply nahi kiya—Gen-Z math ke hisaab se?",
+      "options": [
+        "Shaadi pakki",
+        "Phone hang ho gaya",
+        "Seen-zoned · Aura -100",
+        "Network down"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dil pe mat le bhai, agle week phir try kar."
+    },
+    {
+      "id": "t53",
+      "category": "Meme",
+      "question": "Friends group mein kaunsa plan hamesha 'bas agle mahine pakka' rehta hai?",
+      "options": [
+        "Goa trip",
+        "Sabzi lana",
+        "Electricity bill",
+        "Exam form"
+      ],
+      "answerIndex": 0,
+      "explanation": "Goa ka WhatsApp group 2019 se active hai, ticket aaj tak nahi li."
+    },
+    {
+      "id": "t54",
+      "category": "Cheeky",
+      "question": "Aisi kaunsi cheez hai jo raat bhar bed pe rehti hai aur subah floor pe milti hai?",
+      "options": [
+        "Chappal",
+        "Kambal / Chadar",
+        "Sapna",
+        "Alarm clock"
+      ],
+      "answerIndex": 1,
+      "explanation": "Neend mein wrestling champion banne ke baad kambal neeche hi milta hai."
+    },
+    {
+      "id": "t55",
+      "category": "Gen-Z",
+      "question": "Kisi ne bina gaali diye solid roast maar diya—comment section kya likhega?",
+      "options": [
+        "Mid vibe",
+        "Bro cooked",
+        "Skip ad",
+        "Low battery"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bro cooked and left no crumbs! Full aura gain."
+    },
+    {
+      "id": "t56",
+      "category": "Meme",
+      "question": "Dost ke 'Bas pahunch gaya 5 min mein' ka asli GPS location kya hota hai?",
+      "options": [
+        "Gate ke bahar",
+        "Traffic signal pe",
+        "Abhi ghar pe naha raha hai",
+        "Lift ke andar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Jisne bola 'pahunch gaya', woh abhi jeans dhoondh raha hota hai."
+    },
+    {
+      "id": "t57",
+      "category": "Cheeky",
+      "question": "Jitna zyada andar se nikaaloge, utna bada hota jaata hai—dimag ghuma do!",
+      "options": [
+        "Gaddha (Hole)",
+        "Balloon",
+        "Pahad",
+        "Pocket"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gaddha! Mitti jitni nikalo, gaddha utna hi bada hota hai."
+    },
+    {
+      "id": "t58",
+      "category": "Meme",
+      "question": "Hostel room mein Maggi ki khushboo aate hi kitne 'best friends' appear hote hain?",
+      "options": [
+        "Sirf ek",
+        "Poore floor ki fauj",
+        "Koi nahi",
+        "Sirf warden"
+      ],
+      "answerIndex": 1,
+      "explanation": "2 minute ki Maggi 4 logon mein batne ka purana rivaaj hai."
+    },
+    {
+      "id": "t59",
+      "category": "Gen-Z",
+      "question": "Raat ke 2 baje LinkedIn khol ke career compare karne wale ka haal kya hai?",
+      "options": [
+        "Main character",
+        "Cooked / Burnout",
+        "Speedrunner",
+        "Zero lag"
+      ],
+      "answerIndex": 1,
+      "explanation": "So ja bhai, kal subah sab CEO nahi ban jaate."
+    },
+    {
+      "id": "t60",
+      "category": "Cheeky",
+      "question": "Dono haath se pakad ke gol-gol ghumate hain aur garam hone pe maza aata hai—kya?",
+      "options": [
+        "Cricket ball",
+        "Carrom striker",
+        "Steering wheel",
+        "Hand mixer / Chakki"
+      ],
+      "answerIndex": 3,
+      "explanation": "Seedha chakki ya tadka chalane ka scene hai — dimag shaant rakh!"
+    },
+    {
+      "id": "t61",
+      "category": "Meme",
+      "question": "Indian barber se 'Sirf halka sa trim kar do' bolne ka result kya milta hai?",
+      "options": [
+        "Bollywood look",
+        "Free spa",
+        "Ek hafta topi pehenne wala cut",
+        "Same to same"
+      ],
+      "answerIndex": 2,
+      "explanation": "Barber ne 'thoda' word dictionary se delete kar rakha hai."
+    },
+    {
+      "id": "t62",
+      "category": "Gen-Z",
+      "question": "Chai tapri pe dost ke liye bina bataye bill pay karna kya deta hai?",
+      "options": [
+        "Aura +1000",
+        "Skill issue",
+        "NPC badge",
+        "High ping"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chupchaap chai ka bill bharne wale asli legend hote hain."
+    },
+    {
+      "id": "t63",
+      "category": "Cheeky",
+      "question": "Raat ko seedha chhed mein daalte hain aur subah nikaal lete hain—innocent jawab?",
+      "options": [
+        "Phone charger",
+        "Dahi",
+        "Chammach",
+        "Cap"
+      ],
+      "answerIndex": 0,
+      "explanation": "Phone charger! Subah 100% battery dekhne ka sukoon alag hai."
+    },
+    {
+      "id": "t64",
+      "category": "Meme",
+      "question": "WhatsApp family group mein Sunday subah 6:01 AM pe kya guaranteed milta hai?",
+      "options": [
+        "Exam notes",
+        "Glitter wala Good Morning",
+        "Goa itinerary",
+        "Netflix password"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ek gulab ka phool aur chamakdaar font bina naga ke aata hai."
+    },
+    {
+      "id": "t65",
+      "category": "Cheeky",
+      "question": "Jitna zyada ghisoge, utna jhaag aayega aur haath se fisalega—kya hai?",
+      "options": [
+        "Sabun (Soap)",
+        "Mirror",
+        "Steel plate",
+        "Marble"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sabun! Chhota piece bache toh naye pe chipka dena mandatory hai."
+    },
+    {
+      "id": "t66",
+      "category": "Gen-Z",
+      "question": "Exam se ek raat pehle 14 chapters dekh ke 'Ho jayega bhai' kehna kya hai?",
+      "options": [
+        "Sigma grind",
+        "Full delulu",
+        "Speedrun mode",
+        "Lowkey genius"
+      ],
+      "answerIndex": 1,
+      "explanation": "Delulu is the solulu — jab tak question paper haath mein na aaye."
+    },
+    {
+      "id": "t67",
+      "category": "Meme",
+      "question": "Jab Mummy bole 'Maine nahi chhupaaya, tujhe mil nahi raha'—5 sec baad kya hota hai?",
+      "options": [
+        "Ghar bik jata hai",
+        "Woh exact jagah se nikaal deti hain",
+        "Cheez gayab ho jati hai",
+        "Wi-Fi off ho jata hai"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indian moms ke paas inbuilt X-ray scanner hota hai."
+    },
+    {
+      "id": "t68",
+      "category": "Cheeky",
+      "question": "Muh mein daalte hi meetha lagta hai, par nikalo toh kahin bhi chipak jata hai—kya?",
+      "options": [
+        "Lollipop",
+        "Ganna",
+        "Pudina",
+        "Bubblegum"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bubblegum! Desk ke neeche milne wala ultimate surprise."
+    },
+    {
+      "id": "t69",
+      "category": "Meme",
+      "question": "AC ko 16°C pe chala kar mota kambal odhna kaunsa desi superpower hai?",
+      "options": [
+        "Winter arc",
+        "Battery saver",
+        "Peak comfort science",
+        "Side effect"
+      ],
+      "answerIndex": 2,
+      "explanation": "Koi logic nahi, par neend isse best kahin nahi aati."
+    },
+    {
+      "id": "t70",
+      "category": "Gen-Z",
+      "question": "Group chat mein 'Sunday plan pakka' likhne ke baad aakhiri twist kya hota hai?",
+      "options": [
+        "Sab 10 min pehle aate hain",
+        "Flight upgrade milti hai",
+        "Last minute 4 log cancel",
+        "3 din trip chalta hai"
+      ],
+      "answerIndex": 2,
+      "explanation": "End mein 'bhai ghar pe kaam aa gaya' wala classic message."
+    }
+  ]
+}
